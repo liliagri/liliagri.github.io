@@ -3,4 +3,4 @@
 This is a test index.
 
 ## Navigation
-- testmd.md
+![test](/testmd.md)
